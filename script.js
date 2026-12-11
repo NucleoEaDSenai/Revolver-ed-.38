@@ -58,6 +58,8 @@ const HOTSPOTS = [
     desc: "A alma é a parte oca do interior do cano de uma arma de fogo, que vai geralmente da câmara de explosão até a boca do cano, destinado a resistir pressão dos gases produzidos pela combustão do propelente e orientar o projétil. Pode ser lisa ou raiada, dependendo do tipo de munição para o qual a arma foi projetada" },
   { id: "raias", label: "Raias", position: "0.5258 0.5220 -0.0120", normal: "0.0023 0.8021 0.5971",
     desc: "São sulcos helicoidais (em espiral) no interior do cano. Sua função é imprimir movimento de rotação ao projétil, garantindo estabilidade na trajetória (efeito giroscópico, DESTRÓGIRO ou SINISTRÓGIRO) e maior precisão." },
+  { id: "cabo",                 label: "Cabo (empunhadura)",                    position: "-0.3260 0.1483 -0.0600", normal: "-0.0528 -0.1160 -0.9918",
+    desc: "Parte do revólver destinada à acomodação da mão. Seu formato anatômico e sua superfície texturizada proporcionam firmeza, estabilidade e conforto, contribuindo para a segurança durante o manuseio do armamento." },
 ];
 
 

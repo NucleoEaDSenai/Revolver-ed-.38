@@ -320,7 +320,7 @@ model-viewer.calib-cursor {
   padding: 16px 18px 20px;
   font-size: 14px;
   line-height: 1.6;
-  color: var(--ink-dim);
+  color: var(--white);
 }
 
 /* =========================================================
@@ -335,8 +335,8 @@ model-viewer.calib-cursor {
 
 .hint {
   display: flex;
-  align-items: center;
-  gap: 12px;
+  flex-direction: column;
+  gap: 8px;
   padding: 9px 16px 9px 10px;
   background: rgba(33, 37, 43, 0.85);
   border: 1px solid var(--panel-line);
@@ -349,6 +349,12 @@ model-viewer.calib-cursor {
   line-height: 1.45;
   max-width: 340px;
 }
+.hint-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hint strong { color: var(--white); font-weight: 600; }
 .hint-icon {
   flex: 0 0 auto;
   width: 32px;
