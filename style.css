@@ -215,6 +215,22 @@ model-viewer.calib-cursor {
   }
 }
 
+/* Bolinha SELECIONADA na cor #ED8B00 (sobrescreve o verde acima).
+   Para voltar ao verde, basta apagar este bloco. */
+.hotspot.selected:not(.calib-target) {
+  background: #ED8B00;
+  box-shadow: 0 0 0 10px rgba(237, 139, 0, 0.55), 0 0 22px 8px rgba(237, 139, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.6);
+  animation: hotspot-pulse-selected 1.7s ease-in-out infinite;
+}
+@keyframes hotspot-pulse-selected {
+  0%, 100% {
+    box-shadow: 0 0 0 10px rgba(237, 139, 0, 0.55), 0 0 22px 8px rgba(237, 139, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 15px rgba(237, 139, 0, 0.28), 0 0 28px 12px rgba(237, 139, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.6);
+  }
+}
+
 /* Estado vazio (sem calibração) */
 #empty-state {
   position: absolute;
@@ -452,6 +468,18 @@ model-viewer.calib-cursor {
   color: var(--white);
 }
 .nav-label:hover { color: var(--white); }
+
+/* Peça SELECIONADA na cor #ED8B00 (sobrescreve o verde acima):
+   número do card de informação e bolinha do menu lateral.
+   Para voltar ao verde, basta apagar este bloco. */
+.info-number {
+  background: #ED8B00;
+}
+.nav-item.selected .nav-node {
+  background: #ED8B00;
+  border-color: #ED8B00;
+  box-shadow: 0 0 0 5px rgba(237, 139, 0, 0.28);
+}
 
 /* =========================================================
    Painel de calibração
