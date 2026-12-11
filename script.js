@@ -76,6 +76,7 @@ const CAMERA_PRESETS = {
   "guarda-mato": { theta: 201.93, phi: 115.37, radius: 0.85, fov: 30 },
   "alma-do-cano": { theta: 94, phi: 81.08, radius: 2.0213, fov: 20.11 },
   "raias": { theta: 88.18, phi: 79.27, radius: 1.6, fov: 30 },
+  "cabo": { theta: 230.54, phi: 100, radius: 1.67, fov: 30 },
 };
 
 /* ============================================================= */
