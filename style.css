@@ -11,17 +11,10 @@
   --ink: #f4f5f6;
   --ink-dim: #9aa1ab;
   --ink-faint: #656b74;
-  /* Cor de destaque do sistema: AZUL.
-     (os nomes --green* foram mantidos para não alterar o resto do código)
-     Valores verdes antigos, para voltar se precisar:
-     --green: #008542;
-     --green-strong: #00a352;
-     --green-soft: rgba(0, 133, 66, 0.28);
-     --green-halo: rgba(0, 163, 82, 0.55); */
-  --green: #1e6fd9;
-  --green-strong: #3b8cff;
-  --green-soft: rgba(30, 111, 217, 0.28);
-  --green-halo: rgba(59, 140, 255, 0.55);
+  --green: #008542;
+  --green-strong: #00a352;
+  --green-soft: rgba(0, 133, 66, 0.28);
+  --green-halo: rgba(0, 163, 82, 0.55);
   --white: #ffffff;
   --danger: #c05a4e;
   --radius: 10px;
@@ -154,8 +147,7 @@ model-viewer {
   height: 100%;
   --poster-color: transparent;
   background:
-    /* verde antigo: rgba(0, 133, 66, 0.10) */
-    radial-gradient(ellipse 60% 46% at 50% 58%, rgba(30, 111, 217, 0.10) 0%, rgba(30, 111, 217, 0) 70%),
+    radial-gradient(ellipse 60% 46% at 50% 58%, rgba(0, 133, 66, 0.10) 0%, rgba(0, 133, 66, 0) 70%),
     radial-gradient(circle at 50% 40%, var(--bg-radial-a) 0%, var(--bg-radial-b) 72%);
 }
 
@@ -220,41 +212,6 @@ model-viewer.calib-cursor {
   }
   50% {
     box-shadow: 0 0 0 15px rgba(0, 163, 82, 0.28), 0 0 28px 12px rgba(0, 163, 82, 0.28), 0 2px 6px rgba(0, 0, 0, 0.6);
-  }
-}
-
-/* ---------------------------------------------------------
-   Hotspots em AZUL (sobrescreve as regras verdes acima).
-   Para voltar ao verde, basta apagar ou comentar este bloco.
-   --------------------------------------------------------- */
-.hotspot {
-  --hs-blue: #1e6fd9;
-  --hs-blue-strong: #3b8cff;
-  --hs-blue-soft: rgba(30, 111, 217, 0.28);
-  --hs-blue-halo: rgba(59, 140, 255, 0.55);
-  background: var(--hs-blue);
-  box-shadow: 0 0 0 6px var(--hs-blue-soft), 0 2px 6px rgba(0, 0, 0, 0.55);
-}
-.hotspot:hover {
-  background: var(--hs-blue-strong);
-}
-.hotspot.selected {
-  background: var(--hs-blue-strong);
-  box-shadow: 0 0 0 10px var(--hs-blue-halo), 0 0 22px 8px rgba(59, 140, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.6);
-  animation: hotspot-pulse-blue 1.7s ease-in-out infinite;
-}
-.hotspot.calib-target {
-  background: var(--white);
-  border-color: var(--hs-blue);
-  box-shadow: 0 0 0 9px rgba(255, 255, 255, 0.28);
-  animation: none;
-}
-@keyframes hotspot-pulse-blue {
-  0%, 100% {
-    box-shadow: 0 0 0 10px var(--hs-blue-halo), 0 0 22px 8px rgba(59, 140, 255, 0.45), 0 2px 6px rgba(0, 0, 0, 0.6);
-  }
-  50% {
-    box-shadow: 0 0 0 15px rgba(59, 140, 255, 0.28), 0 0 28px 12px rgba(59, 140, 255, 0.28), 0 2px 6px rgba(0, 0, 0, 0.6);
   }
 }
 
@@ -622,7 +579,7 @@ model-viewer.calib-cursor {
   width: 100%;
   height: 150px;
   background: #101215;
-  color: #bcd8ff; /* verde antigo: #bdeccb */
+  color: #bdeccb;
   border: 1px solid var(--panel-line);
   border-radius: var(--radius-sm);
   padding: 8px;
